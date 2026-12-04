@@ -397,3 +397,7 @@ form .btn{width:100%;margin-top:4px}
   .reveal,.rise{opacity:1;transform:none}
 }
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* отопление: заголовки блоков сверху слева и текст во всю ширину (правки Виктора 04.12) */
+.heat-head-wide h2,.heat-head-wide p:not(.eyebrow){max-width:none}
+.heat-intro .section-head p:not(.eyebrow){font-size:clamp(16px,1.5vw,19px)}

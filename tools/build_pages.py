@@ -360,28 +360,27 @@ heating = (head("Монтаж систем отопления под ключ - 
     <p class="prod-lede rise">Проектируем и собираем внутреннее отопление для складов, цехов и ангаров. Работаем в связке с арендой или покупкой котельной АРПЕЛ - один подрядчик от тепла до каждого контура.</p>
     <div class="prod-hero-facts rise"><span><i></i>Выезд инженера и расчёт</span><span><i></i>Склады, цеха и ангары от 400&nbsp;м²</span><span><i></i>Вместе с котельной или отдельно</span></div>
     <div class="hero-actions rise"><a class="btn" href="#lead">Вызвать инженера</a><a class="btn ghost" href="tel:{PHONE}">Позвонить</a></div>
-    <p class="prod-visual-note rise">Визуализация. Реальные фото и видео с объектов дополняются.</p>
   </div>
 </header>
 
-<section class="section prod-intro" aria-labelledby="heat-intro-title">
-  <div class="wrap prod-intro-grid">
-    <p class="eyebrow reveal">01 / зачем это вам</p>
-    <div class="reveal"><h2 id="heat-intro-title">Котельная даёт тепло.<br><span class="hot">Мы доводим его до каждого метра.</span></h2>
+<section class="section prod-intro heat-intro" aria-labelledby="heat-intro-title">
+  <div class="wrap">
+    <div class="section-head heat-head-wide reveal"><p class="eyebrow">01 / зачем это вам</p><h2 id="heat-intro-title">Котельная даёт тепло.<br><span class="hot">Мы доводим его до каждого метра.</span></h2>
       <p>Основные направления АРПЕЛ - производство, продажа и аренда модульных котельных. Но на объекте часто нет готовой разводки внутри здания или старая система не справляется. Наша бригада параллельно с поставкой котельной соберёт внутреннюю систему отопления: от ввода теплотрассы и гидроузла до магистралей, тепловентиляторов и автоматики.</p></div>
+    <figure class="prod-cutaway reveal"><img src="../assets/img/heating-scheme.webp" alt="Схема отопления склада в разрезе: модульная котельная, теплотрасса, гидроузел, магистрали и тепловентиляторы" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
 <section class="section prod-build" id="scope" aria-labelledby="heat-build-title">
   <div class="wrap">
-    <div class="section-head reveal"><p class="eyebrow">02 / что входит в монтаж</p><h2 id="heat-build-title">Полный контур внутри здания</h2><p>Берём на себя инженерный расчёт, комплектацию и сборку. Точный состав оборудования и работ фиксируем в спецификации после замеров.</p></div>
-    <figure class="prod-cutaway reveal"><img src="../assets/img/heating-scheme.webp" alt="Концептуальная схема отопления склада: модульная котельная, теплотрасса, гидроузел, магистрали и тепловентиляторы" loading="lazy" decoding="async"><figcaption>Концептуальная схема системы отопления склада. Трассировка, диаметры и приборы подбираются под геометрию конкретного здания.</figcaption></figure>
+    <div class="section-head heat-head-wide reveal"><p class="eyebrow">02 / что входит в монтаж</p><h2 id="heat-build-title">Полный контур внутри здания</h2><p>Берём на себя инженерный расчёт, комплектацию и сборку. Точный состав оборудования и работ фиксируем в спецификации после замеров.</p></div>
+    <figure class="prod-cutaway reveal"><img src="../assets/img/heating-inside.webp" alt="Система отопления внутри склада: ввод теплотрассы, гидроузел с насосными группами и магистральные трубы к тепловентиляторам" loading="lazy" decoding="async"></figure>
     <div class="prod-components">
       <article class="prod-component reveal"><span>01</span><h3>Выезд инженера и схема</h3><p>Замеряем здание, учитываем высоту потолков, ворота, колонны и теплопотери. Готовим схему трасс и расстановки приборов.</p></article>
       <article class="prod-component reveal"><span>02</span><h3>Ввод теплотрассы</h3><p>Монтируем утеплённый трубопровод подачи и обратки между модульной котельной и зданием с аккуратным проходом стен.</p></article>
-      <article class="prod-component reveal"><span>03</span><h3>Гидроузел и насосы</h3><p>Собираем котловой и вторичные контуры, насосные группы, систему фильтрации воды и балансировочные узлы.</p></article>
+      <article class="prod-component reveal"><span>03</span><h3>Гидроузел и насосы</h3><p>Монтируем гидроузел (гидрострелку), вторичные контуры и насосные группы, ставим сетчатый косой фильтр.</p></article>
       <article class="prod-component reveal"><span>04</span><h3>Магистральная разводка</h3><p>Прокладываем трубы по расчётным диаметрам с гидрокомпенсаторами, опорами, креплениями и запорной арматурой.</p></article>
-      <article class="prod-component reveal"><span>05</span><h3>Приборы обогрева</h3><p>Устанавливаем водяные тепловентиляторы (в том числе Volcano), регистры или радиаторы - под высоту и задачи помещения.</p></article>
+      <article class="prod-component reveal"><span>05</span><h3>Приборы обогрева</h3><p>Устанавливаем водяные тепловентиляторы (в том числе Volcano), регистры или радиаторы и балансировочные узлы - под высоту и задачи помещения.</p></article>
       <article class="prod-component reveal"><span>06</span><h3>Автоматика и запуск</h3><p>Подключаем терморегуляторы, проводим опрессовку, балансировку контуров, пусконаладку и инструктаж персонала.</p></article>
     </div>
   </div>
@@ -389,14 +388,14 @@ heating = (head("Монтаж систем отопления под ключ - 
 
 <section class="section prod-interior" aria-labelledby="heat-sync-title">
   <div class="wrap prod-interior-grid">
-    <figure class="reveal"><img src="../assets/img/heating-manifold.webp" alt="Визуализация промышленного гидроузла, насосных групп и трубопроводов отопления" loading="lazy" decoding="async"><figcaption>Визуализация узла обвязки и насосных групп</figcaption></figure>
+    <figure class="reveal"><img src="../assets/img/heating-manifold.webp" alt="Визуализация промышленного гидроузла, насосных групп и трубопроводов отопления" loading="lazy" decoding="async"></figure>
     <div class="prod-interior-copy reveal"><p class="eyebrow">03 / в одних руках</p><h2 id="heat-sync-title">Один подрядчик - один результат</h2><p>Когда котельную ставит одна компания, а трубы тянет другая, при первых морозах стороны перекладывают ответственность друг на друга. Если АРПЕЛ делает и источник тепла, и систему внутри здания, гидравлика и мощности согласованы заранее.</p><div class="prod-boundary"><b>АРЕНДА + МОНТАЖ</b><span>привозим котельную на сезон и собираем отопление внутри склада</span><b>ПОКУПКА + МОНТАЖ</b><span>модуль в собственность и полная разводка под ключ</span><b>ОТДЕЛЬНО</b><span>монтаж системы отопления под ваш действующий или новый котёл</span></div><a class="prod-text-link" href="#lead">Заказать выезд инженера <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 
 <section class="section heat-cases" id="cases" aria-labelledby="heat-cases-title">
   <div class="wrap">
-    <div class="section-head reveal"><p class="eyebrow">04 / кейсы и решения</p><h2 id="heat-cases-title">Примеры систем отопления</h2><p>Склады, производственные цеха и ангары. Раздел пополняется реальными фотографиями и видеообзорами с наших объектов.</p></div>
+    <div class="section-head reveal"><p class="eyebrow">04 / кейсы и решения</p><h2 id="heat-cases-title">Примеры систем отопления</h2><p>Склады, производственные цеха и ангары.</p></div>
     <div class="heat-case-grid">
       <article class="heat-case reveal">
         <div class="heat-case-media">
@@ -429,7 +428,6 @@ heating = (head("Монтаж систем отопления под ключ - 
             <div><dt>Приборы</dt><dd>Тепловентиляторы + радиаторы</dd></div>
             <div><dt>Управление</dt><dd>Терморегуляторы по зонам</dd></div>
           </dl>
-          <div class="heat-case-foot"><i></i>Фото и видео с объекта дополняются</div>
         </div>
       </article>
       <article class="heat-case reveal d2">
@@ -450,7 +448,6 @@ heating = (head("Монтаж систем отопления под ключ - 
         </div>
       </article>
     </div>
-    <p class="heat-cases-note reveal">Изображения на карточках - концептуальные визуализации. Живые фотографии и видеоролики смонтированных систем отопления добавляются по мере съёмок на объектах.</p>
   </div>
 </section>
 
@@ -483,7 +480,7 @@ heating = (head("Монтаж систем отопления под ключ - 
 
 <section class="section prod-final" aria-labelledby="heat-final-title"><div class="wrap prod-final-grid">
   <div class="reveal"><p class="eyebrow">АРПЕЛ / монтаж отопления под ключ</p><h2 id="heat-final-title">Приедем на объект и просчитаем систему отопления</h2><p>Оценим здание, предложим понятную схему разводки и подготовим спецификацию - отдельно или вместе с котельной АРПЕЛ.</p><div class="hero-actions"><a class="btn" href="#lead">Заказать выезд инженера</a><a class="btn ghost" href="tel:{PHONE}">Позвонить</a></div></div>
-  <figure class="reveal"><img src="../assets/img/heating-final.webp" alt="Инженер осматривает коллекторный узел и ряд тепловентиляторов Volcano в цехе" loading="lazy" decoding="async"><figcaption>Концептуальная визуализация</figcaption></figure>
+  <figure class="reveal"><img src="../assets/img/heating-final.webp" alt="Инженер осматривает коллекторный узел и ряд тепловентиляторов Volcano в цехе" loading="lazy" decoding="async"></figure>
 </div></section>
 """
     + lead_form("Организуем выезд инженера на объект", "Оставьте телефон - уточним параметры здания, согласуем выезд и просчитаем систему отопления.", "Монтаж отопления")
