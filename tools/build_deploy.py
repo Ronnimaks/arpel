@@ -11,6 +11,7 @@
          python tools/build_deploy.py --https  — после выпуска сертификата
          python tools/build_deploy.py --preview — превью для GitHub Pages: без Метрики, закрыто от поисковиков
 """
+import hashlib
 import json
 import re
 import shutil
@@ -163,6 +164,22 @@ if PREVIEW:
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     (OUT / ".htaccess").unlink()
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+
+# ---------- метка версии у стилей, скриптов и картинок ----------
+# Timeweb разрешает браузеру хранить их год: без метки посетитель видит новую страницу со старым оформлением.
+# Метка - отпечаток содержимого: файл изменился - адрес другой - браузер скачивает заново.
+def stamp(page):
+    def add(m):
+        url = m.group(2)
+        target = (OUT / url.lstrip("/")) if url.startswith("/") else (page.parent / url)
+        if not target.is_file():
+            return m.group(0)
+        return f'{m.group(1)}{url}?v={hashlib.md5(target.read_bytes()).hexdigest()[:8]}"'
+    h = page.read_text(encoding="utf-8")
+    page.write_text(re.sub(r'(\b(?:href|src|srcset|poster)=")([^":?#\s,]+\.(?:css|js|webp|jpg|jpeg|png|svg))(?:\?v=[\w-]*)?"', add, h), encoding="utf-8")
+
+for f in OUT.rglob("*.html"):
+    stamp(f)
 
 files = [f for f in OUT.rglob("*") if f.is_file()]
 print(f"deploy/: {len(files)} файлов, {sum(f.stat().st_size for f in files) / 1e6:.1f} МБ, https={'да' if HTTPS else 'нет'}")

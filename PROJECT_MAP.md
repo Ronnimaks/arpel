@@ -4,7 +4,7 @@
 **04.12.2026: всё в одном месте.** Аренда перенесена сюда (`rent/site` - страница, `rent/tools`, `rent/docs`), папка `../АРПЕЛ` - архив. Один репозиторий `Ronnimaks/arpel` (открытый), ветка `main`; превью https://ronnimaks.github.io/arpel/ собирается само (`.github/workflows/pages.yml`, `build_deploy.py --preview`). Правила для агентов - `AGENTS.md` / `GEMINI.md`. Личное - в папках из `.gitignore`.
 
 27.09.2026: `/production/` посвящена только подготовленным модулям под котельные без котла. Исходник — блок «ПРОИЗВОДСТВО» в `tools/build_pages.py`; стили `.prod-*` в `site/assets/site.css`. Новые изображения `site/assets/img/production-*.webp` описаны в `docs/PRODUCTION_VISUALS.md` и являются концептуальными визуализациями. Главная карточка направления обновлена в `site/index.html`.
-01.12.2026: добавлена страница `/heating/` (сопутствующая услуга - монтаж систем отопления под ключ). Исходник - блок «МОНТАЖ ОТОПЛЕНИЯ» в `tools/build_pages.py`; стили `.addon-service` и `.heat-*` в `site/assets/site.css`; блок перехода добавлен на главную `site/index.html`. Изображения `site/assets/img/heating-*.webp` описаны в `docs/HEATING_VISUALS.md`.
+01.12.2026: добавлена страница `/heating/` (четвёртое направление - монтаж систем отопления под ключ). Исходник - блок «МОНТАЖ ОТОПЛЕНИЯ» в `tools/build_pages.py`; стили `.addon-service` и `.heat-*` в `site/assets/site.css`; блок перехода добавлен на главную `site/index.html`. Изображения `site/assets/img/heating-*.webp` описаны в `docs/HEATING_VISUALS.md`.
 
 | Что | Где |
 | --- | --- |

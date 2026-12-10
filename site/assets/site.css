@@ -131,9 +131,9 @@ p{margin:0}
 .section-head h2{font-size:clamp(30px,7.4vw,56px);margin-top:14px;max-width:16ch}
 .section-head p{margin-top:14px;color:var(--muted);max-width:44ch}
 
-/* ================= ТРИ ДВЕРИ ================= */
+/* ================= ЧЕТЫРЕ ДВЕРИ ================= */
 .doors{display:grid;gap:14px}
-@media(min-width:900px){.doors{grid-template-columns:repeat(3,1fr);gap:18px}}
+@media(min-width:900px){.doors{grid-template-columns:repeat(2,1fr);gap:18px}}
 .door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(68svh,560px);padding:26px 22px;
   text-decoration:none;overflow:hidden;border:1px solid var(--line);background:var(--panel);isolation:isolate}
 @media(min-width:900px){.door{min-height:600px;padding:32px 28px}}
@@ -345,29 +345,6 @@ form .btn{width:100%;margin-top:4px}
   .prod-hero .hero-actions{margin-top:22px}
   .prod-visual-note{margin-top:14px}
   .prod-cutaway img{aspect-ratio:4/3}
-}
-
-/* ================= СОПУТСТВУЮЩАЯ УСЛУГА НА ГЛАВНОЙ ================= */
-.addon-service{display:grid;margin-top:18px;border:1px solid var(--line);background:linear-gradient(135deg,var(--panel-2),var(--panel));text-decoration:none;overflow:hidden;position:relative;transition:border-color .35s ease}
-.addon-service::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
-.addon-service:hover{border-color:rgba(255,138,0,.55)}
-.addon-service:hover::after{transform:scaleX(1)}
-.addon-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0b0d0f}
-.addon-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 1s var(--ease),filter .5s ease;filter:saturate(.9) brightness(.92)}
-.addon-service:hover .addon-media img{transform:scale(1.07);filter:saturate(1.05) brightness(1)}
-.addon-body{padding:26px 22px 28px;display:flex;flex-direction:column;justify-content:center}
-.addon-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.addon-badge{font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border:1px solid rgba(255,138,0,.45);color:var(--amber);background:rgba(255,138,0,.08)}
-.addon-num{font-size:12px;letter-spacing:.2em;color:var(--dim)}
-.addon-body h3{font-size:clamp(24px,6vw,34px);margin-top:16px}
-.addon-body p{margin-top:12px;color:#C9D0D5;max-width:48ch;font-size:15.5px;line-height:1.5}
-.addon-body .go{display:inline-flex;align-items:center;gap:12px;margin-top:20px;font-weight:500;color:var(--amber)}
-.addon-body .go svg{width:22px;height:22px;transition:transform .4s var(--ease)}
-.addon-service:hover .go svg{transform:translateX(6px)}
-@media(min-width:900px){
-  .addon-service{grid-template-columns:1.05fr 1.35fr;align-items:stretch}
-  .addon-media{aspect-ratio:auto;min-height:260px}
-  .addon-body{padding:36px 40px}
 }
 
 /* ================= МОНТАЖ ОТОПЛЕНИЯ: КЕЙСЫ И ОБЪЕКТЫ ================= */
