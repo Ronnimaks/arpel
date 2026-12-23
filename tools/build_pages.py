@@ -36,6 +36,11 @@ def logo():
     </a>"""
 
 
+WIN_LOCK = """<!-- Высота окна запоминается один раз: Instagram и Telegram меняют её при прокрутке, и страница дёргалась -->
+<script>(function(){var w=0;function lock(){var W=window.innerWidth,H=window.innerHeight;if(!H||(W===w&&matchMedia('(pointer:coarse)').matches))return;w=W;window.WIN_H=H;document.documentElement.style.setProperty('--win',H+'px')}lock();addEventListener('resize',lock)})();</script>
+"""
+
+
 def head(title, desc, slug, image):
     return f"""<!DOCTYPE html>
 <html lang="ru">
@@ -58,7 +63,7 @@ def head(title, desc, slug, image):
 <link rel="icon" href="../assets/icons/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/fonts.css">
+{WIN_LOCK}<link rel="stylesheet" href="../assets/fonts.css">
 <link rel="stylesheet" href="../assets/site.css">
 """
 

@@ -36,7 +36,7 @@ body { font-weight:400; }
 .part p,.step p,.zone p,.s p { font-size:15px; }
 .part .t,.step .t,.zone .zt,.s .st { font-size:16px; }
 .photoband { overflow:visible; border:0; height:auto; }
-.scene-frame { height:min(850px,100svh); min-height:600px; position:relative; overflow:hidden; isolation:isolate; background:var(--ground); }
+.scene-frame { height:min(850px,var(--win,100svh)); min-height:600px; position:relative; overflow:hidden; isolation:isolate; background:var(--ground); }
 .scene-frame::after { content:''; position:absolute; inset:-1px; z-index:1; pointer-events:none; background:linear-gradient(0deg,var(--ground) 0%,rgba(16,19,21,.9) 14%,rgba(16,19,21,.12) 64%,var(--ground) 100%); }
 .photoband::after { display:none; }
 .photoband .scene-image,.scene-frame video { position:absolute; inset:0; width:100%; max-width:none; height:100%; object-fit:cover; object-position:center; }
@@ -95,7 +95,7 @@ video.scene-video { opacity:0; transition:opacity .6s; pointer-events:none; z-in
   .cta-row .btn { width:100%; text-align:center; }
   .cta-note { width:100%; text-align:center; }
   .scan,.steps,.geo,.econ,.power,.srv,.faq,.quiz { padding-block:52px; }
-  .scene-frame { height:100svh; min-height:640px; }
+  .scene-frame { height:var(--win,100svh); min-height:640px; }
   .photoband .pb-cap { left:24px; right:24px; bottom:15%; max-width:none; }
   .pb-cap p:not(.eyebrow) { font-size:20px; line-height:1.55; }
   .scene-frame::after { background:linear-gradient(0deg,var(--ground),rgba(16,19,21,.93) 16%,rgba(16,19,21,.18) 67%,var(--ground)); }

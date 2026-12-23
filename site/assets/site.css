@@ -84,7 +84,7 @@ p{margin:0}
 .intro.gone{display:none}
 
 /* ================= ПЕРВЫЙ ЭКРАН ================= */
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.hero{position:relative;height:var(--win,100svh);min-height:560px;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
 .scenes{position:absolute;inset:0;z-index:-1;background:#0b0d0f}
 .scene{position:absolute;inset:0;opacity:0}
 .scene.on{opacity:1}
@@ -93,7 +93,7 @@ p{margin:0}
 @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
 .scenes::after{content:"";position:absolute;inset:0;z-index:2;
   background:linear-gradient(180deg,rgba(16,19,21,.7) 0%,rgba(16,19,21,0) 20%,rgba(16,19,21,.55) 36%,rgba(16,19,21,.9) 60%,var(--ground) 100%)}
-.hero .wrap{padding-bottom:clamp(28px,6vh,64px)}
+.hero .wrap{padding-bottom:clamp(28px,calc(var(--win,100vh)*0.06),64px)}
 .hero h1{font-size:clamp(31px,8.6vw,84px);max-width:12ch;margin-top:12px}
 .hero .eyebrow{color:var(--steel)}
 .nb{white-space:nowrap}
@@ -114,7 +114,7 @@ p{margin:0}
 .reel button.on span{opacity:1}
 @media(min-width:520px){.reel span{opacity:.55}.reel button.on span{opacity:1}}
 .hero .wrap{text-shadow:0 1px 18px rgba(0,0,0,.45)}
-.scroll-cue{position:absolute;right:var(--gutter);bottom:clamp(28px,6vh,64px);width:1px;height:64px;background:rgba(233,237,240,.2);overflow:hidden}
+.scroll-cue{position:absolute;right:var(--gutter);bottom:clamp(28px,calc(var(--win,100vh)*0.06),64px);width:1px;height:64px;background:rgba(233,237,240,.2);overflow:hidden}
 .scroll-cue::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--amber);animation:cue 2s ease-in-out infinite}
 @keyframes cue{to{top:100%}}
 @media(max-width:519px){.scroll-cue{display:none}}
@@ -134,7 +134,7 @@ p{margin:0}
 /* ================= ЧЕТЫРЕ ДВЕРИ ================= */
 .doors{display:grid;gap:14px}
 @media(min-width:900px){.doors{grid-template-columns:repeat(2,1fr);gap:18px}}
-.door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(68svh,560px);padding:26px 22px;
+.door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(calc(var(--win,100svh)*0.68),560px);padding:26px 22px;
   text-decoration:none;overflow:hidden;border:1px solid var(--line);background:var(--panel);isolation:isolate}
 @media(min-width:900px){.door{min-height:600px;padding:32px 28px}}
 .door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);transition:transform 1.2s var(--ease),filter .6s ease;filter:saturate(.85) brightness(.9)}
@@ -213,11 +213,11 @@ form .btn{width:100%;margin-top:4px}
 .foot .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;font-size:12.5px;color:var(--dim)}
 
 /* ================= ВНУТРЕННИЕ СТРАНИЦЫ ================= */
-.page-hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.page-hero{position:relative;min-height:calc(var(--win,100svh)*0.88);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .page-hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:kenburns 14s linear forwards}
 .page-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,19,21,.7) 0%,rgba(16,19,21,.05) 22%,rgba(16,19,21,.55) 40%,rgba(16,19,21,.9) 70%,var(--ground) 100%)}
 .page-hero .wrap{text-shadow:0 1px 18px rgba(0,0,0,.5)}
-.page-hero .wrap{padding-bottom:clamp(32px,7vh,72px)}
+.page-hero .wrap{padding-bottom:clamp(32px,calc(var(--win,100vh)*0.07),72px)}
 .page-hero h1{font-size:clamp(34px,9vw,72px);max-width:14ch;margin-top:18px}
 .page-hero .lede{margin-top:16px;font-size:clamp(16px,4.2vw,20px);color:var(--muted);max-width:36ch}
 .page-hero .hero-actions{margin-top:24px}
@@ -258,12 +258,12 @@ form .btn{width:100%;margin-top:4px}
 .prose .fill{color:var(--amber)}
 
 /* ================= ПРОИЗВОДСТВО МОДУЛЕЙ ================= */
-.prod-hero{position:relative;min-height:100svh;min-height:max(720px,100svh);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.prod-hero{position:relative;min-height:var(--win,100svh);min-height:max(720px,var(--win,100svh));display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .prod-hero-media,.prod-hero-media img{position:absolute;inset:0;width:100%;height:100%}
 .prod-hero-media{z-index:-2}
 .prod-hero-media img{object-fit:cover;object-position:63% 50%}
 .prod-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(16,19,21,.93),rgba(16,19,21,.67) 42%,rgba(16,19,21,.03) 82%),linear-gradient(0deg,var(--ground),transparent 42%)}
-.prod-hero-content{padding-top:140px;padding-bottom:clamp(46px,8vh,92px)}
+.prod-hero-content{padding-top:140px;padding-bottom:clamp(46px,calc(var(--win,100vh)*0.08),92px)}
 .prod-hero h1{font-size:clamp(44px,6.6vw,92px);max-width:13ch;margin-top:26px}
 .prod-lede{font-size:clamp(17px,1.7vw,21px);max-width:42ch;line-height:1.5;color:#D5DCE0;margin-top:24px}
 .prod-hero-facts{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:30px;color:var(--steel);font-size:14px}
@@ -335,7 +335,7 @@ form .btn{width:100%;margin-top:4px}
   .prod-final-grid{grid-template-columns:1fr 1fr;gap:50px}
 }
 @media(max-width:699px){
-  .prod-hero{min-height:760px;min-height:max(760px,100svh)}
+  .prod-hero{min-height:760px;min-height:max(760px,var(--win,100svh))}
   .prod-hero-media img{object-position:center 35%}
   .prod-hero::after{background:linear-gradient(0deg,var(--ground) 0%,rgba(16,19,21,.94) 7%,rgba(16,19,21,.78) 34%,rgba(16,19,21,.06) 80%)}
   .prod-hero-content{padding-top:330px;padding-bottom:38px}

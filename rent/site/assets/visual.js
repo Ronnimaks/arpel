@@ -11,7 +11,8 @@
     warehouseTick = 0;
     if (!warehouseFrame) return;
     const top = warehouseFrame.getBoundingClientRect().top;
-    const progress = Math.max(0, Math.min(1, (innerHeight * .75 - top) / (innerHeight * .9)));
+    const winH = window.WIN_H || innerHeight;
+    const progress = Math.max(0, Math.min(1, (winH * .75 - top) / (winH * .9)));
     // Threefold scroll sensitivity; anchor is the centre of the open gates.
     const scale = reduced.matches || saveData ? 1 : 1 + .035 * 3 * progress;
     warehouseFrame.style.setProperty('--warehouse-scale', scale.toFixed(5));
